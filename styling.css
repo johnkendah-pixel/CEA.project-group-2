@@ -1,0 +1,32 @@
+.boxing {
+    padding: 20px;
+    border: 5px;
+    margin: 40px;
+}
+button{
+    font-family: sans-serif;
+
+}#button1{
+    background-color: gray;
+    color: black;
+}#button2{
+    background-color: gray;
+    color: black;
+}.fcolor{
+    background-color: gray;
+    margin-top: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+body{
+    background-image: url("background\ image.png");
+    background-repeat: no-repeat;
+    background-position: initial;
+    background-color: black;
+    background-attachment: fixed;
+
+}
+ footer{
+    margin-left: 0%;
+    margin-right: 0%;
+ }
