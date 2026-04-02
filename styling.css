@@ -9,24 +9,33 @@ button{
 }#button1{
     background-color: gray;
     color: black;
+    font-size: 30px;
+    border-radius: 0%;
+    padding: 5px;
 }#button2{
     background-color: gray;
     color: black;
-}.fcolor{
+    font-size: 30px;
+    margin-left: 30%;
+    border-radius:  0%;
+    padding: 5px;
+}
+.fcolor{
     background-color: gray;
     margin-top: 100%;
-    margin-left: 0;
-    margin-right: 0;
+   
 }
-body{
+body,main{
     background-image: url("background\ image.png");
     background-repeat: no-repeat;
-    background-position: initial;
-    background-color: black;
+    background-position: center;
+    background-color: rgb(61, 107, 177);
     background-attachment: fixed;
+    background-size: cover;
 
 }
  footer{
     margin-left: 0%;
     margin-right: 0%;
  }
+ 
